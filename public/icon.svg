@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#ea580c" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="url(#grad)" />
+  <!-- Inner White Circle for Contrast -->
+  <circle cx="256" cy="256" r="160" fill="#ffffff" filter="url(#shadow)" />
+  <!-- Food Basket / Heart symbol in center with brand green & orange -->
+  <g transform="translate(146, 146) scale(1.3)">
+    <!-- Leaf 1 (Green) -->
+    <path d="M72 35 C50 15, 20 20, 10 40 C15 65, 55 65, 72 35 Z" fill="#16a34a" opacity="0.9"/>
+    <!-- Leaf 2 (Amber) -->
+    <path d="M102 35 C124 15, 154 20, 164 40 C159 65, 119 65, 102 35 Z" fill="#eab308" opacity="0.9"/>
+    <!-- Basket body (Orange) -->
+    <path d="M30 75 L144 75 L130 130 C128 138, 120 144, 112 144 L62 144 C54 144, 46 138, 44 130 Z" fill="#f97316" />
+    <!-- Basket handle -->
+    <path d="M50 75 C50 45, 124 45, 124 75" fill="none" stroke="#f97316" stroke-width="12" stroke-linecap="round" />
+    <!-- Heart outline inside basket -->
+    <path d="M87 95 C82 90, 72 90, 67 95 C62 100, 62 110, 67 115 L87 132 L107 115 C112 110, 112 100, 107 95 C102 90, 92 90, 87 95 Z" fill="#ffffff" />
+  </g>
+</svg>

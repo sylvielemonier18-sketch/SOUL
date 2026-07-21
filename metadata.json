@@ -1,0 +1,6 @@
+{
+  "name": "Soul Provisions",
+  "description": "Plateforme e-commerce premium pour commander des provisions alimentaires et essentielles pour vos proches en Haïti depuis le Canada, les États-Unis et Haïti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
