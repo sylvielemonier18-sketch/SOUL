@@ -12,6 +12,7 @@ import {
   PRODUCTS, BASKETS, CATEGORIES, DELIVERY_ZONES, TRANSLATIONS, FAQS 
 } from './data';
 import { fetchShopifyProducts } from './lib/shopify';
+import { Analytics } from '@vercel/analytics/react';
 
 // Component Imports
 import Header from './components/Header';
@@ -902,6 +903,9 @@ export default function App() {
 
       {/* PWA INSTALLATION PROMPT ASSISTANT */}
       <PWAInstallBanner currentLang={currentLang} />
+
+      {/* VERCEL WEB ANALYTICS */}
+      <Analytics />
 
       {/* SLIDE CART & SECURED CHECKOUT PROCESS DRAWER */}
       <CartDrawer
